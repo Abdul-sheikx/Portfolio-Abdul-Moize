@@ -207,3 +207,10 @@ footer a { color: var(--accent); }
 .hvac-photos { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 12px; align-items: start; }
 .hvac-photos .media { margin: 0; }
 .hvac-photos img { width: 100%; height: auto; aspect-ratio: 3 / 4; object-fit: contain; }
+
+/* Mini-HVAC : deux cartes côte à côte */
+.hvac-photos { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; align-items: start; min-width: 0; }
+.hvac-photos .media { margin: 0; }
+.hvac-photos .media a { display: flex; align-items: center; justify-content: center; aspect-ratio: 3 / 4; }
+.hvac-photos .media img { display: block; width: 100%; height: 100%; max-height: 300px; object-fit: contain; }
+.hvac-photos figcaption { margin-top: 8px; }
