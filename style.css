@@ -203,3 +203,7 @@ footer a { color: var(--accent); }
 .swot + .swot { border-top:0; }
 #swot > .card { margin-top:16px; }
 @media (max-width:680px) { .swot-grid { grid-template-columns:1fr; } }
+
+.hvac-photos { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 12px; align-items: start; }
+.hvac-photos .media { margin: 0; }
+.hvac-photos img { width: 100%; height: auto; aspect-ratio: 3 / 4; object-fit: contain; }
