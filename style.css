@@ -219,3 +219,7 @@ footer a { color: var(--accent); }
 .added-project-photo { margin-top: 20px; }
 .added-project-photo img { width: 100%; height: 260px; object-fit: contain; }
 @media (max-width: 600px) { .added-project-photo img { height: auto; max-height: 260px; } }
+
+/* Présentation du tri de colis sur toute la largeur */
+#projets .tri-project .added-project-photo { margin-top: 0; }
+#projets .tri-project .media img { width: 100%; height: auto; max-height: none; display: block; }
